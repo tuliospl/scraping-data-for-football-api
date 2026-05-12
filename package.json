@@ -1,0 +1,17 @@
+{
+  "name": "scraping-data-for-football-api",
+  "version": "0.1.0",
+  "description": "Scraper Node.js para extrair jogadores de times.",
+  "type": "module",
+  "scripts": {
+    "scrape": "node src/index.js",
+    "inspect:cdp": "node scripts/inspect-cdp.js",
+    "lint": "node --check src/index.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
